@@ -28,19 +28,6 @@ Modern, responsive dashboard built with React + TypeScript + Vite. State is mana
   - `backend/db.json` — seed data
   - `backend/server.mjs` — custom server (adds `dateCreated` on POST)
 
-### Environment Variables
-
-Create `.env.local` in `project/`:
-
-```
-VITE_BASIC_AUTH_USER=<your-username>
-VITE_BASIC_AUTH_PASS=<your-password>
-# Optional fallback if username/password are not set
-# VITE_ENCRYPTED_AUTH_KEY=Basic <base64-encoded-credentials>
-```
-
-These are used by the Axios interceptor at request time to compute the `Authorization: Basic ...` header. Do not commit `.env.local`.
-
 ### Install
 
 ```bash
